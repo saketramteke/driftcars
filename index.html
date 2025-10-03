@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Drift Minis — Drifting Miniature Cars</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Drift Minis</h1>
+      <nav class="nav">
+        <a href="#gallery">Gallery</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="cart-btn" class="cart-btn" aria-label="Cart (0)">Cart <span id="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <h2>Drift. Slide. Repeat.</h2>
+          <p>High-detail miniature cars built for tabletop drifting fun — collect, customize and race.</p>
+          <a href="#shop" class="cta">Shop Bestsellers</a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <!-- CSS-rendered miniature car -->
+          <div class="mini-car">
+            <div class="body"></div>
+            <div class="wheel w1"></div>
+            <div class="wheel w2"></div>
+            <div class="wheel w3"></div>
+            <div class="wheel w4"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="container gallery">
+      <h3>Gallery</h3>
+      <p class="muted">Swipe through some of our custom builds and paint jobs.</p>
+      <div class="cards" id="gallery-cards">
+        <!-- Cards inserted by JS for convenience -->
+      </div>
+    </section>
+
+    <section id="shop" class="container shop">
+      <h3>Shop</h3>
+      <p class="muted">Pick a drift-ready mini. Click Add to Cart to try the demo cart.</p>
+      <div class="products" id="product-list">
+        <!-- Products populated by script.js -->
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h3>About Drift Minis</h3>
+      <p>We craft highly detailed miniature cars optimized for small-scale drifting tracks and tabletop competitions. Built with balance, low-friction tires, and modular bumpers for easy customization.</p>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h3>Contact</h3>
+      <form id="contact-form" autocomplete="off">
+        <div class="form-row">
+          <label>Name <input type="text" name="name" id="name" required /></label>
+          <label>Email <input type="email" name="email" id="email" required /></label>
+        </div>
+        <div class="form-row">
+          <label>Message <textarea name="message" id="message" rows="4" required></textarea></label>
+        </div>
+        <div class="form-row actions">
+          <button type="submit" class="btn">Send Message</button>
+          <div id="form-msg" class="form-msg" role="status" aria-live="polite"></div>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Drift Minis — made with <span aria-hidden="true">♥</span></small>
+    </div>
+  </footer>
+
+  <!-- Cart modal -->
+  <div id="cart-modal" class="modal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-label="Cart">
+      <button class="modal-close" id="close-cart">&times;</button>
+      <h4>Your Cart</h4>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-footer">
+        <div>Total: ₹<span id="cart-total">0.00</span></div>
+        <button id="checkout-btn" class="btn primary">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
